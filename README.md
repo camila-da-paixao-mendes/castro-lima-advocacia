@@ -28,6 +28,19 @@ Landing page de uma página para um escritório de advocacia de família **fict�
 - `DESIGN.md`: sistema de design (cores, tipografia, espaçamento e componentes).
 - `textos/`: textos da página, pesquisa dos cards jurídicos e prompts das fotos.
 
+## Como usei IA neste projeto
+
+Construí este site em parceria com ferramentas de IA: o Claude (Anthropic) para estratégia, textos e código, e um gerador de imagens para as fotos. Usei a IA como uma equipe que executa rápido, e fiquei com o papel de direção: definir o que fazer, escolher entre as opções e aprovar ou pedir ajustes.
+
+- **Conceito e direção:** escolhi o nicho (advocacia de família em Niterói), o público e o tom entre as propostas geradas, e também a variação visual que virou o site.
+- **Decisões de design:** pedi as barras fixas e o parallax, escolhi o verde-musgo como cor de destaque e mantive as barras empilhadas no computador depois de comparar as versões.
+- **Fotos:** escrevi e ajustei os prompts das sócias e do escritório. Quando uma edição piorou a imagem, descartei e refiz.
+- **Testes em dispositivos:** testei no inspetor do Chrome (iPhone SE, iPhone 16, Pixel 9 Pro, iPad mini, iPad Pro, Surface e notebook) e pedi correções específicas para cada tela.
+- **Checagem dos fatos:** os textos jurídicos foram conferidos nas fontes oficiais (STJ, Planalto e CNJ) antes de entrar no site, e seguem as regras de publicidade da OAB.
+- **Revisão:** usei uma revisão de design no fim e comparei o antes e o depois de cada sugestão antes de aceitá-la.
+
+O que este projeto mostra é saber transformar uma ideia em um site publicado: briefing, decisões de design, testes em vários tamanhos de tela, checagem de conteúdo e publicação. A IA acelerou a execução, e a direção e o controle de qualidade ficaram comigo.
+
 ## Créditos
 
 - Fotos das sócias e do escritório geradas por IA. As pessoas são fictícias.
