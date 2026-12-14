@@ -23,6 +23,16 @@ Landing page de uma página para um escritório de advocacia de família **fict�
 - Acessibilidade: link para pular ao conteúdo, HTML semântico, textos alternativos e foco visível.
 - SEO: título e descrição, canonical, Open Graph com imagem de compartilhamento, dados estruturados (JSON-LD) e sitemap.
 
+## Prévias
+
+![Computador e celular](previews/capa.png)
+
+![Responsivo: computador, tablet e celular](previews/responsivo.png)
+
+![Telas no celular](previews/celular.png)
+
+![Seções no computador](previews/secoes.png)
+
 ## Processo
 
 - `PRODUCT.md`: conceito, público e posicionamento.
@@ -44,3 +54,7 @@ Construí este site em parceria com ferramentas de IA: o Claude (Anthropic) para
 - Design e desenvolvimento: Camila.
 
 > O escritório, as pessoas, os números de OAB, o telefone e o endereço do escritório são fictícios. O conteúdo tem caráter apenas informativo.
+
+## Precisa de uma página assim?
+
+Fale comigo pela [Workana](https://www.workana.com/freelancer/b046ca2294db6b493829137db5eedb49).
